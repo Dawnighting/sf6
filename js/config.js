@@ -244,27 +244,6 @@
         avatar: "images/langgou-avatar.jpg"
       },
       {
-        id: "Dible",
-        mode: ["经典"],
-        characters: [
-          { name: "ED", rankLabel: "M2300", value: 2300 },
-          { name: "深红毒蛇", rankLabel: "M2200", value: 2200 },
-          { name: "艾莲娜", rankLabel: "M2200", value: 2200 },
-          { name: "舞", rankLabel: "M2200", value: 2200 },
-          { name: "杰米", rankLabel: "M2200", value: 2200 },
-          { name: "特瑞", rankLabel: "M2200", value: 2200 },
-          { name: "隆", rankLabel: "M2100", value: 2100 },
-          { name: "布兰卡", rankLabel: "M2100", value: 2100 },
-          { name: "英格丽德", rankLabel: "M2100", value: 2100 },
-          { name: "传奇随机", rankLabel: "M2000+", value: 2000 }
-        ],
-        price: 150,
-        priceFirst5: 60,
-        priceFirst10: 120,
-        avatar: "images/dible-avatar.jfif",
-        pro: "TEC"
-      },
-      {
         id: "德州夏洛特",
         mode: ["经典"],
         characters: [
@@ -285,9 +264,9 @@
           { name: "维嘉", rankLabel: "M2200", value: 2200 },
           { name: "隆", rankLabel: "M2200", value: 2200 },
           { name: "豪鬼", rankLabel: "M2100", value: 2100 },
-          { name: "肯", rankLabel: "M2000", value: 2000 },
-          { name: "卢克", rankLabel: "M2000", value: 2000 },
-          { name: "特瑞", rankLabel: "M2000", value: 2000 },
+          { name: "肯", rankLabel: "M2200", value: 2200 },
+          { name: "卢克", rankLabel: "M2200", value: 2200 },
+          { name: "特瑞", rankLabel: "M2200", value: 2200 },
           { name: "ED", rankLabel: "M1900", value: 1900 },
           { name: "英格丽德", rankLabel: "M1900", value: 1900 },
           { name: "亚思敏", rankLabel: "M1900", value: 1900 }
@@ -416,7 +395,8 @@
         mode: ["经典"],
         levels: [
           { name: "金柏莉", rankLabel: "M2200", value: 2200 },
-          { name: "曼侬", rankLabel: "M2100", value: 2100 }
+          { name: "曼侬", rankLabel: "M2100", value: 2100 },
+          { name: "阿里克斯", rankLabel: "M2100", value: 2100 }
         ],
         teachingChars: ["金柏莉", "曼侬"],
         price: 80,
@@ -504,26 +484,6 @@
         avatar: "images/langgou-avatar.jpg"
       },
       {
-        id: "Dible",
-        mode: ["经典"],
-        levels: [
-          { name: "ED", rankLabel: "M2300", value: 2300 },
-          { name: "深红毒蛇", rankLabel: "M2200", value: 2200 },
-          { name: "艾莲娜", rankLabel: "M2200", value: 2200 },
-          { name: "舞", rankLabel: "M2200", value: 2200 },
-          { name: "杰米", rankLabel: "M2200", value: 2200 },
-          { name: "特瑞", rankLabel: "M2200", value: 2200 },
-          { name: "隆", rankLabel: "M2100", value: 2100 },
-          { name: "布兰卡", rankLabel: "M2100", value: 2100 },
-          { name: "英格丽德", rankLabel: "M2100", value: 2100 },
-          { name: "传奇随机", rankLabel: "M2000+", value: 2000 }
-        ],
-        teachingChars: ["ED", "深红毒蛇", "艾莲娜", "舞", "杰米", "特瑞", "隆", "布兰卡", "英格丽德"],
-        price: 150,
-        avatar: "images/dible-avatar.jfif",
-        pro: "TEC"
-      },
-      {
         id: "德州夏洛特",
         mode: ["经典"],
         levels: [
@@ -541,9 +501,9 @@
           { name: "维嘉", rankLabel: "M2200", value: 2200 },
           { name: "隆", rankLabel: "M2200", value: 2200 },
           { name: "豪鬼", rankLabel: "M2100", value: 2100 },
-          { name: "肯", rankLabel: "M2000", value: 2000 },
-          { name: "卢克", rankLabel: "M2000", value: 2000 },
-          { name: "特瑞", rankLabel: "M2000", value: 2000 },
+          { name: "肯", rankLabel: "M2200", value: 2200 },
+          { name: "卢克", rankLabel: "M2200", value: 2200 },
+          { name: "特瑞", rankLabel: "M2200", value: 2200 },
           { name: "ED", rankLabel: "M1900", value: 1900 },
           { name: "英格丽德", rankLabel: "M1900", value: 1900 },
           { name: "亚思敏", rankLabel: "M1900", value: 1900 }

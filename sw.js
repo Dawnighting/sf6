@@ -1,5 +1,5 @@
 /* 街霸6 服务站 Service Worker：网络优先 + 离线兜底 */
-var CACHE = "sf6-v5.2";
+var CACHE = "sf6-v5.3";
 var ASSETS = [
   "./",
   "./index.html",
@@ -17,7 +17,6 @@ var ASSETS = [
   "./images/bluebird-avatar.jpg",
   "./images/daji-avatar.png",
   "./images/daosikesi-avatar.png",
-  "./images/dible-avatar.jfif",
   "./images/gaowang-avatar.jfif",
   "./images/huoyun-avatar.jpg",
   "./images/langgou-avatar.jfif",
